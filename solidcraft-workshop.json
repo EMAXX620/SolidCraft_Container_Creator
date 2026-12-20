@@ -15,12 +15,10 @@
     "lid",
     "storage",
     "twist-lock",
-    "bayonet",
     "threads",
     "snap-fit",
     "sliding-lid",
     "patterns",
-    "fdm",
     "3d-printing"
   ],
   "permissions": [],
