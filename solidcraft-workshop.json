@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "container-creator",
+  "name": "Container Creator",
+  "kind": "plugin",
+  "version": "0.5.1",
+  "licence": "MIT",
+  "min_app_version": "0.50.0",
+  "summary": "Print-ready containers with lids, round or rectangular: TwistLock, FDM thread, snap-fit or slide lids, and grooved or dimpled patterns.",
+  "description": "README.md",
+  "category": "generators",
+  "tags": [
+    "container",
+    "box",
+    "lid",
+    "storage",
+    "twist-lock",
+    "bayonet",
+    "threads",
+    "snap-fit",
+    "sliding-lid",
+    "patterns",
+    "fdm",
+    "3d-printing"
+  ],
+  "permissions": [],
+  "files": [
+    {
+      "asset": "container-creator.zip",
+      "role": "package"
+    },
+    {
+      "path": "showcase.png",
+      "role": "image"
+    }
+  ]
+}
